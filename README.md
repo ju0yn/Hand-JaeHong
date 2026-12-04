@@ -2,7 +2,7 @@
 
 한양대학교 ERICA 캠퍼스를 소개하고, 학생 생활에 도움이 되는 기능을 모은 웹사이트입니다.
 
-🔗 **사이트 바로가기:** https://ju0yn.github.io/Not-Jaehong-But-Jaehong/
+🔗 **사이트 바로가기:** https://ju0yn.github.io/Hand-JaeHong/
 
 ## 주요 기능
 
